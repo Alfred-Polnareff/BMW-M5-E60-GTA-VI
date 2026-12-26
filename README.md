@@ -30,7 +30,7 @@ This M5 is a separate car. The game knows it under its own name.
 ## The V10 sound
 
 The M5 has its own V10 engine sound, added to the audio of the game.
-It has no turbo noise, like the real car. It idles at 850 rpm and revs to 8,250 rpm.
+It idles at 850 rpm and revs to 8,250 rpm.
 
 ![The engine bay of the M5](images/m5_engine_bay.jpg)
 
@@ -122,7 +122,7 @@ Ce mod ajoute la BMW M5 E60 à GTA VI sur PC, avec son V10. Elle ne remplace auc
 ## Une voiture unique
 
 - **Son nom :** le jeu la connaît sous le nom « BMW M5 E60 (2005) ».
-- **Son son :** un son de V10 propre à la voiture, ajouté à l'audio du jeu, sans bruit de turbo.
+- **Son son :** un son de V10 propre à la voiture, ajouté à l'audio du jeu.
 - **Sa conduite :** propulsion, 1 755 kg, 520 Nm, 7 rapports, 8 250 tr/min, 305 km/h.
 - **Ses feux et son compteur :** chaque feu est à sa vraie place. La vitesse, le régime et le rapport sont en direct.
 - **Ses dégâts :** la carrosserie plie et les vitres cassent.
