@@ -1,0 +1,73 @@
+# clé | français | anglais  /  key | French | English
+362b2422 | M5 E60 (2005) | M5 E60 (2005)
+8a1fd847 | BMW | BMW
+a024b866 | Étrier avant Brembo | Brembo Front Caliper
+dd8bb333 | Étrier arrière Brembo | Brembo Rear Caliper
+a500b90f | Disque avant Brembo | Brembo Front Disc
+ec33c774 | Disque arrière Brembo | Brembo Rear Disc
+cc5acc3b | Jante BMW M5 d’origine | BMW M5 OEM Rim
+c8153235 | Jante BMW 2 | BMW Rim 2
+360afd5a | Jante BMW 3 | BMW Rim 3
+bd8a0e83 | Jante BMW 4 | BMW Rim 4
+a6715f71 | Jante BMW 5 | BMW Rim 5
+3c6bada0 | Jante BMW 6 | BMW Rim 6
+6fb44ec3 | Jante BMW 7 | BMW Rim 7
+70570070 | Freins Brembo | Brembo Brakes
+6d7a58b2 | Pare-chocs Série 5 | 5 Series Bumper
+c97cc285 | Pare-chocs M5 antibrouillards | M5 Bumper with Fog Lights
+19e18da4 | Pare-chocs M5 US | US M5 Bumper
+b4a91b64 | Barre de protection simple | Single Bash Bar
+8238d1b2 | Barres de protection doubles | Double Bash Bar
+87962a00 | Phares chromés | Chrome Headlights
+6d8675e7 | Phares noirs | Black Headlights
+83b6472b | Phares noirs et lamelles | Black Lights + Louvers
+68cb6bde | Éléments de séparateur vissés | Bolt-On Splitter Elements
+a3dba35a | Séparateur agressif avec ailettes | Aggressive Splitter with Fins
+ade947f9 | Séparateur recourbé | Curved Splitter
+c48f94b5 | Moustaches hautes coudées | High Angled Canards
+c782a68e | Moustaches classiques | Classic Canards
+daa0bf3e | Moustaches carrées | Square Canards
+84841309 | Pare-chocs Série 5 | 5 Series Bumper
+7f27b0c2 | Pare-chocs M Sport | M Sport Bumper
+0c2b0b22 | Pare-chocs M5 US | US M5 Bumper
+a4534646 | Feux arrière à lamelles | Louvered Taillights
+5f01ade6 | Sorties roulées | Rolled Tips
+02616115 | Sorties fines | Slim Tips
+d8080c63 | Deux grandes sorties | Two Large Tips
+ab4b4130 | Sorties ovales doubles | Dual Oval Tips
+b8925baa | Quatre grandes sorties | Four Large Tips
+96fc915a | Sorties ovales noires | Black Oval Tips
+2f0f6220 | Sorties roulées noires | Black Rolled Tips
+8a3b4f0b | Rétroviseurs noirs | Black Mirrors
+c1bf9a28 | Rétroviseurs chromés | Chrome Mirrors
+d3baa810 | Crochet de remorquage vissé | Screw-In Tow Hook
+0f6d0486 | Attelage à boule | Ball Hitch
+0abbd983 | Prise d’air de toit 1 | Roof Scoop 1
+500ec58a | Prise d’air de toit 2 | Roof Scoop 2
+5e546215 | Prise d’air de toit 3 | Roof Scoop 3
+c097a790 | Coffre de toit | Roof Box
+cfecde74 | Rails de toit | Roof Rails
+08ad6998 | Barres de toit sur rail | Rail-Mounted Roof Bars
+9a470ccd | Barres de toit à ventouses | Suction Cup Roof Bars
+ad893351 | Galerie | Roof Rack
+01fdf1c8 | Barres de toit rétro avec planches | Retro Roof Bars with Boards
+090e2468 | Barres de toit rétro vissées avec planches | Bolt-On Retro Roof Bars with Boards
+b6f4b29b | Bas de caisse custom | Custom Side Skirts
+de17a7d1 | Bas de caisse de rue | Street Side Skirts
+4a540184 | Bas de caisse effilé carré | Square Tapered Side Skirts
+68423d60 | Bas de caisse avec ailettes vissées | Side Skirts with Bolt-On Fins
+ce0d08f4 | Bas de caisse aileron avant | Front Fin Side Skirts
+91b9973f | OEM | OEM
+8a1084d3 | Jante BMW M5 d’origine | BMW M5 OEM Rim
+185f1b62 | Jante BMW 2 | BMW Rim 2
+bb3e5008 | Jante BMW 3 | BMW Rim 3
+1803271a | Jante BMW 4 | BMW Rim 4
+4cf59227 | Jante BMW 5 | BMW Rim 5
+c4a08296 | Jante BMW 6 | BMW Rim 6
+6e37fc90 | Jante BMW 7 | BMW Rim 7
+01e2ada1 | Phares chromés | Chrome Headlights
+0f944904 | Phares noirs | Black Headlights
+f60d197a | Feux arrière à lamelles | Louvered Taillights
+26b0fac1 | Phares noirs et lamelles | Black Lights + Louvers
+7cbd17e0 | Rétroviseurs chromés | Chrome Mirrors
+67ecf184 | Rétroviseurs noirs | Black Mirrors
