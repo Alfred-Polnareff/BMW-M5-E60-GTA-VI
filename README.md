@@ -10,6 +10,18 @@ You can see it in the traffic, find it parked on the map, open its bonnet and tu
 
 *Version française plus bas.*
 
+## Download and install
+
+1. Download `BMW_M5_E60.zip` on the [Releases page](https://github.com/Alfred-Polnareff/BMW-M5-E60-GTA-VI/releases).
+2. Extract the whole zip and open the folder.
+3. Double-click `INSTALL_EN.bat` (English) or `INSTALLER_FR.bat` (French).
+4. Choose the game folder. The installation starts by itself.
+5. Start the game, enter a game, then press **Shift+F12**.
+
+**Uninstall:** in the game folder, double-click `UNINSTALL_EN.bat` or `DESINSTALLER_FR.bat`. Choose one car, only the mod loader, or everything.
+
+Make a copy of your save first. Windows can show a warning, because the files are not signed.
+
 ## A unique car, not a model swap
 
 A model swap puts a new 3D shape on a car of the game. The old car is lost, and the new one keeps its name, its sound and its handling.
@@ -30,7 +42,7 @@ This M5 is a separate car. The game knows it under its own name.
 ## The V10 sound
 
 The M5 has its own V10 engine sound, added to the audio of the game.
-It idles at 850 rpm and revs to 8,250 rpm.
+It has no turbo noise, like the real car. It idles at 850 rpm and revs to 8,250 rpm.
 
 ![The engine bay of the M5](images/m5_engine_bay.jpg)
 
@@ -63,7 +75,7 @@ It idles at 850 rpm and revs to 8,250 rpm.
 - 7 BMW rims in their own "OEM" tab.
 - 43 window stickers.
 - Complete kits at Vice Auto Customs.
-- The Brembo brakes, the paints and the other rims come from the game.
+- The paints and the other rims come from the game. Some body parts are adapted from parts of the game.
 
 ![The M5 at Vice Auto Customs](images/m5_garage.jpg)
 
@@ -75,21 +87,20 @@ It idles at 850 rpm and revs to 8,250 rpm.
 - The launcher must start the original game file from the game folder.
 - Some garage menus are closed for the M5: stripes, liveries, extra diffusers, rear bash bars and four interior menus.
 - To spawn the car, press Shift+F12. It is unlocked, not owned, and has no tracker.
-- To remove the car, delete its folder.
 
 ---
 
 ## About this repository
 
 This repository contains the open source code that puts the M5 in the game.
-**It does not contain the car files:** the 3D model, the textures, the sounds and the data tables. It does not contain any file of the game.
-So, this code alone does not give a playable car.
+**The car files are not in the code:** the 3D model, the textures, the sounds and the data tables are only in the zip of the Releases page.
 
 | Folder | Content |
 |---|---|
 | `city_extension/source` | The M5 in the traffic, its parked spots, locks, alarm and windows (C++) |
 | `tools` | Python tools that build the car folder: car table, handling, engine sound |
 | `mods` | Settings and texts of the car, in English and in French |
+| `installer` | The install and uninstall scripts (PowerShell), in English and in French |
 | `loader` | The program that adds the car folder to the game in memory (C++), and its tests |
 | `third_party/vise` | VISE plugin headers (MIT) |
 
@@ -105,7 +116,7 @@ The comments in the code are mostly in French.
 ## Licence and credits
 
 - The code is open source, under the [MIT licence](LICENSE). It will stay open source.
-- The licence covers the code. It does not cover the pictures.
+- The licence covers the code. It does not cover the pictures or the car files of the zip.
 - Parts of the code come from VISE (zexrox, letilav0) and ViceHook (Ethan Aldrich), also MIT. See [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt).
 - Map background: [GTAVIMap](https://jeanropke.github.io/GTAVIMap/) by jeanropke.
 
@@ -119,14 +130,26 @@ Free fan project. It is not linked to Rockstar Games, Take-Two or BMW. The names
 
 Ce mod ajoute la BMW M5 E60 à GTA VI sur PC, avec son V10. Elle ne remplace aucune voiture.
 
+## Télécharger et installer
+
+1. Téléchargez `BMW_M5_E60.zip` sur la [page Releases](https://github.com/Alfred-Polnareff/BMW-M5-E60-GTA-VI/releases).
+2. Décompressez tout le zip et ouvrez le dossier.
+3. Double-cliquez sur `INSTALLER_FR.bat`.
+4. Choisissez le dossier du jeu. L'installation part toute seule.
+5. Lancez le jeu, entrez dans une partie, puis faites **Maj+F12**.
+
+**Désinstaller :** dans le dossier du jeu, double-cliquez sur `DESINSTALLER_FR.bat`. Choisissez une voiture, seulement le chargeur, ou tout.
+
+Faites d'abord une copie de votre sauvegarde. Windows peut montrer un avertissement, car les fichiers ne sont pas signés.
+
 ## Une voiture unique
 
 - **Son nom :** le jeu la connaît sous le nom « BMW M5 E60 (2005) ».
-- **Son son :** un son de V10 propre à la voiture, ajouté à l'audio du jeu.
+- **Son son :** un son de V10 propre à la voiture, ajouté à l'audio du jeu, sans bruit de turbo.
 - **Sa conduite :** propulsion, 1 755 kg, 520 Nm, 7 rapports, 8 250 tr/min, 305 km/h.
 - **Ses feux et son compteur :** chaque feu est à sa vraie place. La vitesse, le régime et le rapport sont en direct.
 - **Ses dégâts :** la carrosserie plie et les vitres cassent.
-- **Son garage :** 44 pièces de carrosserie, 7 jantes BMW dans un onglet « OEM » et 43 autocollants. Les freins Brembo, les peintures et les autres jantes viennent du jeu.
+- **Son garage :** 44 pièces de carrosserie, 7 jantes BMW dans un onglet « OEM » et 43 autocollants. Les peintures et les autres jantes viennent du jeu. Certaines pièces de carrosserie sont adaptées de pièces du jeu.
 
 ## Où la trouver sur la carte
 
@@ -142,8 +165,8 @@ Ce mod ajoute la BMW M5 E60 à GTA VI sur PC, avec son V10. Elle ne remplace auc
 ## Le dépôt
 
 Ce dépôt contient le code ouvert qui met la M5 dans le jeu, sous licence MIT. Le code restera ouvert.
-**Il ne contient pas les fichiers de la voiture** (modèle 3D, textures, sons, tables), ni aucun fichier du jeu. Ce code seul ne donne donc pas une voiture jouable.
-La licence couvre le code. Elle ne couvre pas les images.
+**Les fichiers de la voiture ne sont pas dans le code** (modèle 3D, textures, sons, tables). Ils sont seulement dans le zip de la page Releases.
+La licence couvre le code. Elle ne couvre ni les images, ni les fichiers de la voiture.
 
 Version du jeu : 1.0.2.1 seulement. Pour construire le code, installez les outils C++ de Visual Studio 2022, puis lancez `build.ps1`.
 
